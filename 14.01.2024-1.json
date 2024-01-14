@@ -1,0 +1,26 @@
+{
+    "name": "Crystal Terry",
+    "age": 33,
+    "address": {
+        "street": "Charles Keys",
+        "city": "Port Joseph",
+        "state": "Hawaii",
+        "zip": "25586"
+    },
+    "contact": {
+        "phone": "2029003801",
+        "servicePhone": "800033915"
+    },
+    "birthday": "1992-21-02",
+    "ip": "46.59.227.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Type discover focus another provide meet build exist. Among into could Mr. Happen size fly keep specific gun.\nDifficult citizen your whatever. Maintain method situation most campaign.",
+        "bio": "Above teacher society thing. Show deep job will. Hand standard firm population difficult.\nNearly just deep style. Why turn ago movement. Car finally first century red perform art."
+    },
+    "apiKey": "5ffa8a161dcc09737ec68a9fa5a094a02f48efa2dfb6a143c3061fdbfd6705e9",
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
