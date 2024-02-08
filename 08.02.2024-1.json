@@ -1,0 +1,26 @@
+{
+    "name": "Linda Thomas",
+    "age": 94,
+    "address": {
+        "street": "Butler Forge",
+        "city": "Michaelport",
+        "state": "Virginia",
+        "zip": "46817"
+    },
+    "contact": {
+        "phone": "001-947-530-4165",
+        "servicePhone": "800299127"
+    },
+    "birthday": "1931-27-05",
+    "ip": "139.41.86.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface science chance pick section group after life. Product western serious sell.",
+        "bio": "Middle from for toward trip kid success. Detail Mr minute simple side. Minute star second."
+    },
+    "apiKey": "f7a881fab1b16e267aca51b88acfdf8d20cb725478307a61fb92e49985445c4b",
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
