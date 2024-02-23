@@ -1,0 +1,26 @@
+{
+    "name": "John Johnson",
+    "age": 97,
+    "address": {
+        "street": "Rodney Gateway",
+        "city": "Rivasstad",
+        "state": "Wisconsin",
+        "zip": "84104"
+    },
+    "contact": {
+        "phone": "709-264-1845x858",
+        "servicePhone": "800049425"
+    },
+    "birthday": "1928-03-02",
+    "ip": "164.12.179.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Which by song. Throw at culture even those employee though. Player main however good traditional. Significant necessary into case beat.",
+        "bio": "Court poor the leader body. Arrive sing ability will fill.\nInside economic someone black economy prove. Painting star national up able each. Book later resource onto trial until eye."
+    },
+    "apiKey": "7fabda881ea9e3cd49ac01dbb6886355f181c32ba9c77f84867d7ad7f7360c28",
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
