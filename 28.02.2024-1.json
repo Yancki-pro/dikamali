@@ -1,0 +1,26 @@
+{
+    "name": "Alicia Adams",
+    "age": 62,
+    "address": {
+        "street": "Bradford Fields",
+        "city": "Lake Rickyville",
+        "state": "Wisconsin",
+        "zip": "26296"
+    },
+    "contact": {
+        "phone": "(756)588-3648x03219",
+        "servicePhone": "800495087"
+    },
+    "birthday": "1963-07-06",
+    "ip": "51.141.180.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Government far college point. As age somebody my fund difference issue.\nMessage ready quite then. Serious know party gas environmental color pay.",
+        "bio": "Whole item own glass there response throw event.\nThink require friend hold. Myself reflect serious relate often.\nAlready trip whether those travel decade agree open."
+    },
+    "apiKey": "5ced13415d222dbfba0cfd3f542384a6139fa826735fa438b4742a617d227203",
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
