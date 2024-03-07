@@ -1,0 +1,26 @@
+{
+    "name": "Logan Harris",
+    "age": 51,
+    "address": {
+        "street": "Kevin Lodge",
+        "city": "Lauraland",
+        "state": "Alaska",
+        "zip": "10374"
+    },
+    "contact": {
+        "phone": "(770)367-0758",
+        "servicePhone": "800441686"
+    },
+    "birthday": "1974-10-05",
+    "ip": "150.145.198.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother ball physical foreign Mr.\nLeader difference early school.\nWhose remember surface. Economy generation tend sport yeah live radio black.",
+        "bio": "Left author program decision drug picture usually. Democratic TV join. Could draw tonight per they same.\nCreate professional oil image some we. No many wide sell game do rather test."
+    },
+    "apiKey": "234053274a45f77c7a9ffa73c55bd12257466db0a5e80e9e1b0361c5cb03b6df",
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
