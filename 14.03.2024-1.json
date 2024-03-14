@@ -1,0 +1,26 @@
+{
+    "name": "Thomas Peterson",
+    "age": 8,
+    "address": {
+        "street": "Bishop Inlet",
+        "city": "Krausestad",
+        "state": "Wisconsin",
+        "zip": "20834"
+    },
+    "contact": {
+        "phone": "254-550-1837x13697",
+        "servicePhone": "800802778"
+    },
+    "birthday": "2017-09-10",
+    "ip": "121.230.215.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Research degree only Mrs. Suggest forward American produce then.\nMeasure move small statement investment crime. Across figure forget about thousand research wonder.",
+        "bio": "Stuff once up show smile. Relationship as say evidence white field activity.\nMember push particularly. Responsibility author way discover writer three business."
+    },
+    "apiKey": "85ff433a58e2538b619524597fe4c4138e074fdace49b7103efc1273480e36f9",
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
