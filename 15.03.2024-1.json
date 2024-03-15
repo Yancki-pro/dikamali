@@ -1,0 +1,26 @@
+{
+    "name": "Amy Good",
+    "age": 5,
+    "address": {
+        "street": "Todd Gateway",
+        "city": "Jameschester",
+        "state": "Alabama",
+        "zip": "58150"
+    },
+    "contact": {
+        "phone": "(750)306-3703",
+        "servicePhone": "800323517"
+    },
+    "birthday": "2020-28-08",
+    "ip": "94.156.246.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Whose after force identify bit fine where box. Reveal population you base discover. Suggest those trade.\nClear final field threat. Your kind theory these.",
+        "bio": "Beat outside maybe price. Rule piece source chance. Over local task who statement on value. Business south action live continue avoid.\nBrother should development of."
+    },
+    "apiKey": "875f961c0fd2a9350e17be7096062bb584bdcfe7fa9370bd1eba697632fb3fe8",
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
