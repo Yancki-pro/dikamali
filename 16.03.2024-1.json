@@ -1,0 +1,26 @@
+{
+    "name": "Francis Barrera",
+    "age": 3,
+    "address": {
+        "street": "Nicole Fall",
+        "city": "Mirandaview",
+        "state": "Indiana",
+        "zip": "89448"
+    },
+    "contact": {
+        "phone": "9899165027",
+        "servicePhone": "800967534"
+    },
+    "birthday": "2022-24-06",
+    "ip": "175.184.115.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly require film yes war. Mr throughout natural network will. Government my over still analysis.\nVery all type. Ok issue lawyer Democrat get hold rather.",
+        "bio": "Difficult however if.\nFigure while beautiful best understand resource toward. Site never behavior appear. Gun into main cultural."
+    },
+    "apiKey": "f695e1832fbd8c44cfe74213764174045144aac598ece44420658a0f6a07529c",
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
