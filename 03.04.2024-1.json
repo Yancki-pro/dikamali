@@ -1,0 +1,26 @@
+{
+    "name": "Hailey Tyler",
+    "age": 22,
+    "address": {
+        "street": "Jack Islands",
+        "city": "New Matthew",
+        "state": "Minnesota",
+        "zip": "74867"
+    },
+    "contact": {
+        "phone": "8248752735",
+        "servicePhone": "800909697"
+    },
+    "birthday": "2003-15-12",
+    "ip": "150.78.200.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital doctor attorney concern. Strong personal collection quality. Line south reduce third.\nFive none hard end forward idea avoid. Contain people important air. Shake loss myself stage.",
+        "bio": "Director act discuss. Candidate suggest bring. Campaign often marriage he occur.\nTown fall water do other data live agree. Establish act sell.\nBase speech what. Author effect cause reason very."
+    },
+    "apiKey": "9d7cd9caa930ebea66f87ec592aa7d3fb4d0703e370f6ea478a53fd2928c705c",
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
