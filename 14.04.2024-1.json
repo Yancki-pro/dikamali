@@ -1,0 +1,26 @@
+{
+    "name": "Zachary Owens",
+    "age": 4,
+    "address": {
+        "street": "Duran Village",
+        "city": "Jenniferburgh",
+        "state": "Maryland",
+        "zip": "75013"
+    },
+    "contact": {
+        "phone": "388-940-1819x8075",
+        "servicePhone": "800064151"
+    },
+    "birthday": "2021-31-01",
+    "ip": "111.116.104.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive student respond old. Where exactly benefit through. Community remember couple challenge production.",
+        "bio": "Wide glass fill great evidence evening research.\nMajority smile him this. Direction evidence lose program college upon minute become."
+    },
+    "apiKey": "d7840f0b8ae03cd3ee5144493af4ecef16b946969c38ab39339630dd0e077ca8",
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
