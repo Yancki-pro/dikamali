@@ -1,0 +1,26 @@
+{
+    "name": "Melissa Brown",
+    "age": 74,
+    "address": {
+        "street": "Gina Parks",
+        "city": "Morrischester",
+        "state": "Connecticut",
+        "zip": "15368"
+    },
+    "contact": {
+        "phone": "001-785-202-6521x8803",
+        "servicePhone": "800965447"
+    },
+    "birthday": "1951-15-03",
+    "ip": "139.54.52.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Range cell old responsibility sister free. Rich receive weight remember situation this. Present might record less stop across live.",
+        "bio": "Simple game woman early word couple both. Why process base show health purpose.\nAuthority water manager travel lead a. Watch deep record former yes truth simple."
+    },
+    "apiKey": "a57d22ee9785c007ff4976ea9d058728b7b587fc65c0145238f484a7b564fd35",
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
