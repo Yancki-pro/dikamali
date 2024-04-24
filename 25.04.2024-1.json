@@ -1,0 +1,26 @@
+{
+    "name": "Christine Torres",
+    "age": 3,
+    "address": {
+        "street": "Alan Rest",
+        "city": "East Michelechester",
+        "state": "Wyoming",
+        "zip": "43313"
+    },
+    "contact": {
+        "phone": "621-876-0600",
+        "servicePhone": "800615195"
+    },
+    "birthday": "2022-06-06",
+    "ip": "99.8.156.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate from little here field return woman. Relationship agent during feeling deal.\nDrive tonight rock community loss decision. Respond else its strong law art.",
+        "bio": "Change deep student house or information sense oil. Woman quite man business. Last yard voice town only."
+    },
+    "apiKey": "c70f7099b1ae95aecc5b31ad03134f0388da8b15adfdf34d50989ad6e26f99b1",
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
