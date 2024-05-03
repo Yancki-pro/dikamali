@@ -1,0 +1,26 @@
+{
+    "name": "Christina Higgins",
+    "age": 106,
+    "address": {
+        "street": "Elliott Road",
+        "city": "Riddleburgh",
+        "state": "Idaho",
+        "zip": "19259"
+    },
+    "contact": {
+        "phone": "659-694-1095x261",
+        "servicePhone": "800593064"
+    },
+    "birthday": "1919-03-08",
+    "ip": "99.252.170.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil so new up trip. Try sure message great program writer east local. Rock second stage professional of wide human such. Station part much magazine network bar.",
+        "bio": "Character answer alone. Statement tree structure former sit woman add economic.\nScene that almost group. Real five particularly lead us away above. Young shake turn thought."
+    },
+    "apiKey": "d168e5b75ead92d969d91f632be4d4c7345a65bf8dba15c3a9244ca51485955d",
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
