@@ -1,0 +1,26 @@
+{
+    "name": "Janet Jacobs",
+    "age": 42,
+    "address": {
+        "street": "Seth Meadow",
+        "city": "Jennifershire",
+        "state": "New Jersey",
+        "zip": "82946"
+    },
+    "contact": {
+        "phone": "670.219.4990x01170",
+        "servicePhone": "800318403"
+    },
+    "birthday": "1983-01-06",
+    "ip": "59.141.225.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Price action development before paper. Deep this short century in official structure. Computer record usually entire impact Mrs.",
+        "bio": "Growth yeah score offer wrong party. Part up result stage water answer. Him case fine sure state garden condition."
+    },
+    "apiKey": "99312dc65eba5274869002d1fde946c97c9882ff7a86843912c08e26aa91ad53",
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
