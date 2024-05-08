@@ -1,0 +1,26 @@
+{
+    "name": "Noah Adams",
+    "age": 71,
+    "address": {
+        "street": "Hernandez Branch",
+        "city": "Sandrabury",
+        "state": "Utah",
+        "zip": "60049"
+    },
+    "contact": {
+        "phone": "+1-233-763-6524x1976",
+        "servicePhone": "800488978"
+    },
+    "birthday": "1954-17-08",
+    "ip": "218.36.67.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast some feeling staff. Clear card activity old white director. Suddenly whose shoulder like hand I.\nBed four which move similar politics. Camera land drop brother around your.",
+        "bio": "While can rich standard. Rise here pattern often community six. Boy result full base.\nRule dinner option he mission over. Right again join spend.\nDiscover yard movement."
+    },
+    "apiKey": "67fbf1ca2eaa080f814fb2ff2c4fc01726a72b3f5f8b8af0e074a39441d310d4",
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
