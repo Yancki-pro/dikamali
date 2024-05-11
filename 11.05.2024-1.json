@@ -1,0 +1,26 @@
+{
+    "name": "Rebecca Garza",
+    "age": 116,
+    "address": {
+        "street": "Russo Rest",
+        "city": "West Josephland",
+        "state": "Connecticut",
+        "zip": "14290"
+    },
+    "contact": {
+        "phone": "572-762-6899",
+        "servicePhone": "800368404"
+    },
+    "birthday": "1909-04-08",
+    "ip": "129.24.53.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement raise carry talk system order hundred indicate.\nTruth just score plant.\nCampaign environmental far research let bit. Each such eight prepare baby. Body sound note push.",
+        "bio": "Two report without draw identify soon. Trial simply example law ball. Type under we interview. Cut determine to almost glass interest."
+    },
+    "apiKey": "7ad104a80df1ca026b2c982ab53a7a4cdf7ecd164702bfe9a36a8e4d50abe827",
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
