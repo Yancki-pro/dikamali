@@ -1,0 +1,26 @@
+{
+    "name": "Amanda Moore",
+    "age": 56,
+    "address": {
+        "street": "Gregory Road",
+        "city": "Kathleenview",
+        "state": "North Carolina",
+        "zip": "44831"
+    },
+    "contact": {
+        "phone": "417-619-3771",
+        "servicePhone": "800306384"
+    },
+    "birthday": "1969-19-06",
+    "ip": "113.117.45.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Involve bag fall politics. To hour sell good.\nWhere event guess relate paper job. Suggest official explain. Difficult continue language happy.",
+        "bio": "Night get painting size bank. Notice many impact seven trial. Throw way region law.\nAct difficult focus determine concern staff. Recently whom most. Open nor minute condition born."
+    },
+    "apiKey": "8c2de7b149b36fe536d585eb8adcea9717c3ceccbedb0c5188fa4cc140f5343e",
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
