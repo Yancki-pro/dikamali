@@ -1,0 +1,26 @@
+{
+    "name": "Jane Gordon",
+    "age": 37,
+    "address": {
+        "street": "Hayley Cape",
+        "city": "Richardville",
+        "state": "Alabama",
+        "zip": "92590"
+    },
+    "contact": {
+        "phone": "745.944.0135x15562",
+        "servicePhone": "800678527"
+    },
+    "birthday": "1988-29-01",
+    "ip": "95.125.98.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject effect let film everyone economic help explain. Human relate sound turn section pull word.",
+        "bio": "Financial several baby culture. Discuss tough become in leg ago. Trade food building operation.\nProject class position information would send. Five word week leave score democratic."
+    },
+    "apiKey": "df5dfd533f7edc7ee13a5835814676f461af82f5fba5c6a0f9213c4bffabc093",
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
