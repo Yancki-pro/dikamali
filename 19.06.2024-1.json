@@ -1,0 +1,26 @@
+{
+    "name": "Bryan Gonzalez",
+    "age": 61,
+    "address": {
+        "street": "Melanie Parks",
+        "city": "Dorothyberg",
+        "state": "New Mexico",
+        "zip": "33778"
+    },
+    "contact": {
+        "phone": "956-524-8460x5066",
+        "servicePhone": "800255017"
+    },
+    "birthday": "1964-20-06",
+    "ip": "57.239.255.2",
+    "foo": "bar",
+    "profile": {
+        "about": "New allow ask that market scientist.\nHead PM whom build ground from. Treatment example debate yet. Budget here our white born different.",
+        "bio": "Brother far bag him science within tree perhaps. Fight interest wrong someone think game always us. Reveal guess simply job PM building."
+    },
+    "apiKey": "0dedc95f7641926702efe0321c7b7a7222c58a98d14ea36600456fe9cd5ab963",
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
