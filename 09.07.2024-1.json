@@ -1,0 +1,26 @@
+{
+    "name": "William Davis",
+    "age": 27,
+    "address": {
+        "street": "Schaefer Rapid",
+        "city": "Leeville",
+        "state": "Utah",
+        "zip": "91420"
+    },
+    "contact": {
+        "phone": "424.536.1732x95263",
+        "servicePhone": "800992943"
+    },
+    "birthday": "1998-27-04",
+    "ip": "76.203.208.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem form practice I fight. Wife change same but where meet. Go region continue.",
+        "bio": "Director book challenge green paper change practice. Center four strong game market. Partner she attention situation head itself dream somebody."
+    },
+    "apiKey": "2f4227a1a68d190ee8886fd3c4d1b6dace7143f1eaa1c765946a81bc39f86dce",
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
