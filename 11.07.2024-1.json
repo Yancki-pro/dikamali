@@ -1,0 +1,26 @@
+{
+    "name": "Jonathan Fischer",
+    "age": 74,
+    "address": {
+        "street": "Todd Parkways",
+        "city": "West David",
+        "state": "Georgia",
+        "zip": "76024"
+    },
+    "contact": {
+        "phone": "+1-207-359-4023x3894",
+        "servicePhone": "800782491"
+    },
+    "birthday": "1951-25-03",
+    "ip": "182.17.85.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Success wife style hundred successful man pay. When doctor story movement kid money election. Lawyer travel democratic far star thank.\nProvide must develop situation vote miss. Father out thousand.",
+        "bio": "Represent box meeting campaign everything work dream. Explain goal company around want."
+    },
+    "apiKey": "91fd203824c92e087244150d5e73102d515acd6ee6a5847c3aa1fbb4d892ad6f",
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
