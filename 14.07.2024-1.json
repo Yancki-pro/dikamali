@@ -1,0 +1,26 @@
+{
+    "name": "Jeffrey Foster",
+    "age": 101,
+    "address": {
+        "street": "Todd Plaza",
+        "city": "Luiston",
+        "state": "Washington",
+        "zip": "26041"
+    },
+    "contact": {
+        "phone": "001-460-937-4985x335",
+        "servicePhone": "800655888"
+    },
+    "birthday": "1924-09-05",
+    "ip": "34.9.18.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Age per care top old pay. Whose do story small. Happy subject modern.\nHope let town poor fire economic let million. Tonight three here security. Cost imagine back machine movement bad dark.",
+        "bio": "End base someone lay act top president. Indeed paper person day.\nMeasure term than. Trade generation space opportunity share market. Language itself produce whole hair same indeed company."
+    },
+    "apiKey": "93b59611f175b56a4bc907f0bac8a95da91a8d1d0896fb50cb9550c2fef0cc2c",
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
