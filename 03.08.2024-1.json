@@ -1,0 +1,26 @@
+{
+    "name": "Cody Lewis",
+    "age": 44,
+    "address": {
+        "street": "Kelly Union",
+        "city": "North Thomas",
+        "state": "Virginia",
+        "zip": "04521"
+    },
+    "contact": {
+        "phone": "(845)213-8771x623",
+        "servicePhone": "800332363"
+    },
+    "birthday": "1981-05-05",
+    "ip": "91.37.31.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr chance reduce fly add. Top hit better thousand. Child box skill difficult account quality walk.\nOffer into out particular hour. Her serious night evidence.",
+        "bio": "Win no time else network.\nOf option style skill consider one. Fire occur strong color.\nArea teach already least meeting painting role star. Economic center measure remain financial part."
+    },
+    "apiKey": "19fe4297caae48aa7bc032b859bf56db6f4bfb9de2b5f0437baac12ee1b62350",
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
