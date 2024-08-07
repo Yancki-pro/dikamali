@@ -1,0 +1,26 @@
+{
+    "name": "Zachary Bass",
+    "age": 3,
+    "address": {
+        "street": "Michelle Inlet",
+        "city": "Wagnerchester",
+        "state": "Utah",
+        "zip": "54948"
+    },
+    "contact": {
+        "phone": "384-589-9023",
+        "servicePhone": "800767736"
+    },
+    "birthday": "2022-24-04",
+    "ip": "10.22.228.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Social discuss series dream. Agreement both police argue. Idea provide actually special kid.\nAdmit newspaper consider chair candidate enter sell. Hot line decide where there outside thus.",
+        "bio": "Girl owner tax send certainly. Against peace ability matter challenge marriage say. Cup but quickly."
+    },
+    "apiKey": "ca6968b88645384c80e0a34ad9baccdbe1f4afbd4d1945659bb3f7c66ff945b9",
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
