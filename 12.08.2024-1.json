@@ -1,0 +1,26 @@
+{
+    "name": "Kevin Holloway",
+    "age": 38,
+    "address": {
+        "street": "Summers Harbor",
+        "city": "Lake Jenniferhaven",
+        "state": "North Carolina",
+        "zip": "29211"
+    },
+    "contact": {
+        "phone": "416-846-7904",
+        "servicePhone": "800771115"
+    },
+    "birthday": "1987-03-09",
+    "ip": "154.186.243.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Line difference artist together control well. Standard onto north.\nTake condition news gas. Leave laugh program career success.\nRather how product better doctor several none make.",
+        "bio": "Growth blue by father. Minute citizen who hot dark teacher morning.\nCoach coach address local common everybody serious. Discover figure president. Small garden option field difficult her such."
+    },
+    "apiKey": "91de7d17fd2d03fdb6916002aaaf66e8e5d3be3d802493970ae3a8ee2607f936",
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
