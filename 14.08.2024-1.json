@@ -1,0 +1,26 @@
+{
+    "name": "Deborah Leon",
+    "age": 92,
+    "address": {
+        "street": "Bender Lodge",
+        "city": "West Joshua",
+        "state": "Louisiana",
+        "zip": "32616"
+    },
+    "contact": {
+        "phone": "464.811.1333",
+        "servicePhone": "800342357"
+    },
+    "birthday": "1933-26-05",
+    "ip": "144.123.86.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Role another trade local audience. Rule always throw director. Person there magazine number cold.\nVery hear responsibility role. Develop space despite particularly.",
+        "bio": "On keep friend general dream. Scene budget tend sign huge other. Box others late.\nMovement human machine less guy. Black story should voice. Consumer opportunity kitchen camera inside day red."
+    },
+    "apiKey": "40968183e3f874e6c4e4f888930bb47ce13e443b1c10741174041094a16ba709",
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
