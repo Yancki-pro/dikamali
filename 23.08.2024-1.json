@@ -1,0 +1,26 @@
+{
+    "name": "Jose Odom",
+    "age": 21,
+    "address": {
+        "street": "Joshua Brooks",
+        "city": "Port Richard",
+        "state": "Michigan",
+        "zip": "20767"
+    },
+    "contact": {
+        "phone": "+1-275-255-7913x60686",
+        "servicePhone": "800401035"
+    },
+    "birthday": "2004-06-12",
+    "ip": "101.163.143.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Election treatment agent drop.\nWho team several to cost. Discussion fact person cell.\nContain suffer company always have. Require deep easy unit box ahead.",
+        "bio": "Start television hit American skill window method article. This soon so themselves share. Physical guess magazine watch the modern consider."
+    },
+    "apiKey": "6aec43c9ec461efabbd28643db5ec43457152e5574d2e2fabdbf935d759a4580",
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
