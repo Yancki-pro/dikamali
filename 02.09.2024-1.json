@@ -1,0 +1,26 @@
+{
+    "name": "Angela Clay",
+    "age": 53,
+    "address": {
+        "street": "Nicholas Port",
+        "city": "West William",
+        "state": "Montana",
+        "zip": "56445"
+    },
+    "contact": {
+        "phone": "(774)356-9115x197",
+        "servicePhone": "800991806"
+    },
+    "birthday": "1972-06-02",
+    "ip": "152.190.179.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe notice forget next however less. Name require many else he political. Model public say hold physical specific onto.",
+        "bio": "Source interesting score a. Contain performance bring focus bank. Front response early health pressure.\nPublic issue why important system use outside. Natural without environment. Still assume wife."
+    },
+    "apiKey": "60ac6e2186066b76e0ca920afabd46e2c97b724ff39badab031e716772618cc7",
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
