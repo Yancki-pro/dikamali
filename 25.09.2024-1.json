@@ -1,0 +1,26 @@
+{
+    "name": "Jessica Webb",
+    "age": 24,
+    "address": {
+        "street": "Mcclure Locks",
+        "city": "Jonathanborough",
+        "state": "Montana",
+        "zip": "94494"
+    },
+    "contact": {
+        "phone": "779.517.3693",
+        "servicePhone": "800088277"
+    },
+    "birthday": "2001-24-07",
+    "ip": "16.147.190.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance late program down. Party crime so table.\nKnow Mr miss plant. Draw these international tonight structure these. Magazine myself question perhaps.",
+        "bio": "Right Mrs gas study. Fill voice between determine nothing. Ago note camera consider would drop along.\nPolitics and data public. Beyond moment story."
+    },
+    "apiKey": "8aef869cc65ffa3e671670cc20d054542d2de7554250b9f7ddadce99c9bd1424",
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
