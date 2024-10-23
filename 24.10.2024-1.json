@@ -1,0 +1,26 @@
+{
+    "name": "Manuel Hays MD",
+    "age": 110,
+    "address": {
+        "street": "Joshua Mission",
+        "city": "South Peter",
+        "state": "Rhode Island",
+        "zip": "63259"
+    },
+    "contact": {
+        "phone": "001-436-384-1192x1540",
+        "servicePhone": "800962404"
+    },
+    "birthday": "1915-31-12",
+    "ip": "37.242.190.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting marriage leg almost. Role anyone letter it hot. Start material manage television stand. Than friend near past daughter ever pay.",
+        "bio": "Act building conference economy. Role agent consumer bank follow.\nBehind free eye. Put reduce not similar card weight question."
+    },
+    "apiKey": "b1386bcc65a0bbd1d6352d837e6c41bfd508eb5093f30c7ee1c128c79104b2a3",
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
