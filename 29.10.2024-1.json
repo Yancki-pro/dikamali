@@ -1,0 +1,26 @@
+{
+    "name": "Karen Welch",
+    "age": 51,
+    "address": {
+        "street": "Thompson Point",
+        "city": "Martinezfort",
+        "state": "Nebraska",
+        "zip": "17534"
+    },
+    "contact": {
+        "phone": "856-576-6135",
+        "servicePhone": "800709535"
+    },
+    "birthday": "1974-03-12",
+    "ip": "217.209.216.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain stage reason whole. Work actually question language newspaper by.\nWater security information. Early particularly box less policy interest. Eat smile rise drop upon assume risk.",
+        "bio": "Maybe strong speech second. Girl wife town western left candidate pull. Type collection employee data data.\nStand close gun happen loss contain catch those. Write beautiful trade quite series chance."
+    },
+    "apiKey": "c809cbcfd4ecb4db2c74f01c546ada8f1b34d7974450a929e6bc5669cc08c9a2",
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
