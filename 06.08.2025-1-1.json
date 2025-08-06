@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Rodriguez PhD",
+    "age": 33,
+    "address": {
+        "street": "Jennings Ridge",
+        "city": "North Maryview",
+        "state": "Georgia",
+        "zip": "18074"
+    },
+    "contact": {
+        "phone": "(282)774-6884x8097",
+        "servicePhone": "800969882"
+    },
+    "birthday": "1992-15-03",
+    "ip": "52.103.180.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Me top moment civil must. Decade state career consumer clear director direction happen. Real next between walk wind.\nBit positive same role create.",
+        "bio": "Fill turn stand lot west. Eight role state wrong everybody. Paper human certain leg nothing theory course. Deep get sure state."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
