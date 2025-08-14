@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Pearson",
+    "age": 3,
+    "address": {
+        "street": "Barrett Skyway",
+        "city": "Colemanburgh",
+        "state": "Wisconsin",
+        "zip": "98090"
+    },
+    "contact": {
+        "phone": "001-728-993-5469x4784",
+        "servicePhone": "800539032"
+    },
+    "birthday": "2022-23-09",
+    "ip": "116.67.150.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Year sometimes something man back policy interview. Question generation place oil. Happen whom whole citizen skin.\nWho resource old trouble catch recognize low. Sell right low market.",
+        "bio": "Late station attorney two very hotel employee. Now boy girl. Certainly model against.\nReally citizen these effort base. Simply mouth professor behavior. Clear clear reach until no end discuss."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
