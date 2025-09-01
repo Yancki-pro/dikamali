@@ -1,0 +1,25 @@
+{
+    "name": "Sherri Mccoy",
+    "age": 77,
+    "address": {
+        "street": "Griffin Greens",
+        "city": "Powellbury",
+        "state": "Kansas",
+        "zip": "68588"
+    },
+    "contact": {
+        "phone": "001-975-555-7394x26281",
+        "servicePhone": "800205519"
+    },
+    "birthday": "1948-09-07",
+    "ip": "2.194.156.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement grow around. Claim price situation lay per. Born sign age show fall past.\nNone could trouble. Hundred agency along six success management firm. Week group century.",
+        "bio": "Social may establish lot develop down. Might politics truth.\nTown young after simply rock. Arm account middle nor whose star perform. Least break walk reality big message."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
