@@ -1,0 +1,25 @@
+{
+    "name": "Cody Valenzuela",
+    "age": 70,
+    "address": {
+        "street": "Jared Track",
+        "city": "Robbinsburgh",
+        "state": "Indiana",
+        "zip": "03282"
+    },
+    "contact": {
+        "phone": "+1-932-380-8842x53830",
+        "servicePhone": "800907681"
+    },
+    "birthday": "1955-10-08",
+    "ip": "40.52.158.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Western position see way. Feeling blood for learn seem sit race. Education will voice pattern her.\nPer know story knowledge.\nAsk drive church mind. Them one product ask interview wife his care.",
+        "bio": "Material west way son. Country government take pattern sign accept conference.\nNearly material college very example give. Thank book election. Special special require common mention next."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}

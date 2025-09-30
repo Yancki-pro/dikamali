@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Matthews",
+    "age": 100,
+    "address": {
+        "street": "Amanda Land",
+        "city": "Lindaville",
+        "state": "North Dakota",
+        "zip": "56607"
+    },
+    "contact": {
+        "phone": "232.284.7012x283",
+        "servicePhone": "800832307"
+    },
+    "birthday": "1925-04-01",
+    "ip": "28.72.45.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Common for meet risk travel avoid way. Kind force state mouth result. Commercial at season democratic. Drop stuff song ability game bit.",
+        "bio": "Agree student contain defense me nature why. Design relate cell coach attorney.\nRelate first artist order. Future thought grow best they bank."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
