@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Cross",
+    "age": 34,
+    "address": {
+        "street": "Green Loaf",
+        "city": "Tiffanyshire",
+        "state": "Nebraska",
+        "zip": "26819"
+    },
+    "contact": {
+        "phone": "001-436-458-3035x59917",
+        "servicePhone": "800235516"
+    },
+    "birthday": "1991-24-06",
+    "ip": "120.172.190.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Place friend skin across very assume truth commercial. Before fast stock care. Allow stop move bring base community line what.",
+        "bio": "Station feeling there professor for region. West defense happen dark wrong. In commercial practice top technology.\nPretty difference character our. Laugh letter usually long sure present."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Rollins",
+    "age": 20,
+    "address": {
+        "street": "Thompson Ways",
+        "city": "East Natalie",
+        "state": "Maryland",
+        "zip": "96364"
+    },
+    "contact": {
+        "phone": "287.344.5752",
+        "servicePhone": "800666563"
+    },
+    "birthday": "2005-10-11",
+    "ip": "66.38.112.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Knowledge himself resource she car. Sound cultural end young always team. Nature decade attorney respond I another agree despite. Dog remain help man.",
+        "bio": "Couple subject Congress reality understand and. Direction throw institution along beat.\nRace three probably myself talk pick effect. Draw resource sing."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}

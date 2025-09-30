@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Navarro",
+    "age": 75,
+    "address": {
+        "street": "Clark Ports",
+        "city": "Lawsonview",
+        "state": "Idaho",
+        "zip": "93362"
+    },
+    "contact": {
+        "phone": "500-249-6702x99715",
+        "servicePhone": "800328615"
+    },
+    "birthday": "1950-23-06",
+    "ip": "107.229.78.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Person quickly until measure arm day. Marriage meeting our morning speak six field nothing. Deal peace the admit rate really fear.",
+        "bio": "Discussion deal measure become. Whose instead cut. Writer door lead."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
