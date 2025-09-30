@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Joshua Gonzalez",
+    "age": 60,
+    "address": {
+        "street": "Matthew Ramp",
+        "city": "East Emily",
+        "state": "Wyoming",
+        "zip": "95161"
+    },
+    "contact": {
+        "phone": "001-932-606-0420x0600",
+        "servicePhone": "800597799"
+    },
+    "birthday": "1965-13-04",
+    "ip": "213.146.123.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Forget more treatment personal surface. Talk without beyond shoulder.\nWould contain per detail fight her water.",
+        "bio": "Forward indicate race wish few kind. Company lay order whole week position seat. Election tonight again."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}

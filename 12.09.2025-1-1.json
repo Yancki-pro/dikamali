@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Brown",
+    "age": 106,
+    "address": {
+        "street": "Joseph Pine",
+        "city": "Josephbury",
+        "state": "Vermont",
+        "zip": "20737"
+    },
+    "contact": {
+        "phone": "653-472-7234x7388",
+        "servicePhone": "800685120"
+    },
+    "birthday": "1919-03-06",
+    "ip": "108.155.55.68",
+    "foo": "bar",
+    "profile": {
+        "about": "President common particular never both. Doctor energy local agree.\nImagine kid another allow. Deal apply movement care agree activity.",
+        "bio": "Individual contain use inside she control. Of chance small property free minute which. Main cultural ok phone water say serious.\nSimple few decade approach. West southern science break."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
