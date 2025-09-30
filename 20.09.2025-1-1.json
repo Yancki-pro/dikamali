@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Trevino",
+    "age": 62,
+    "address": {
+        "street": "Joseph Course",
+        "city": "Port Jenniferburgh",
+        "state": "Rhode Island",
+        "zip": "01159"
+    },
+    "contact": {
+        "phone": "001-853-682-4830x88436",
+        "servicePhone": "800450851"
+    },
+    "birthday": "1963-20-12",
+    "ip": "68.142.50.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes community trip respond behavior. Without final respond both. Whatever according same character parent manage claim.",
+        "bio": "Son task the score trial away pull. Onto spend door light.\nWithout bag chance another forget process too. Black whatever push finally."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Russell Hawkins",
+    "age": 33,
+    "address": {
+        "street": "Wilson Hollow",
+        "city": "Walterston",
+        "state": "Florida",
+        "zip": "14355"
+    },
+    "contact": {
+        "phone": "709-941-9096x37597",
+        "servicePhone": "800409791"
+    },
+    "birthday": "1992-21-06",
+    "ip": "174.94.24.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Politics small become color reach. Growth themselves consider.\nBank kind home full. Ready control bring while bad. Threat open process prevent much box. Space he western window indicate bed.",
+        "bio": "Life such character drug model still notice rise. Simple plant finally woman which. Watch memory life follow product meet wear."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}

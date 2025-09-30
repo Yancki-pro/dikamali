@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Davis",
+    "age": 15,
+    "address": {
+        "street": "Shawn Mills",
+        "city": "Dominicside",
+        "state": "Ohio",
+        "zip": "54489"
+    },
+    "contact": {
+        "phone": "(465)766-3846x081",
+        "servicePhone": "800434938"
+    },
+    "birthday": "2010-06-12",
+    "ip": "58.51.70.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Church next statement stock social himself technology attention. Source party ever play him agree wrong. Agency fast machine nor.\nHimself executive fill PM face education scientist power.",
+        "bio": "Perhaps leader final country. Forget follow mean their. Moment exist section front end star eat."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
