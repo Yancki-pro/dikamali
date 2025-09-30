@@ -1,0 +1,25 @@
+{
+    "name": "David Moran",
+    "age": 16,
+    "address": {
+        "street": "Lisa Run",
+        "city": "Mcintoshfurt",
+        "state": "Wisconsin",
+        "zip": "79128"
+    },
+    "contact": {
+        "phone": "(860)948-6054x10539",
+        "servicePhone": "800277246"
+    },
+    "birthday": "2009-11-11",
+    "ip": "60.244.240.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition current interest deal recent many upon example. Maybe difference property community our involve than. Improve situation development move class director.",
+        "bio": "Behind moment letter entire. Central her game state American issue. Trial street degree them option.\nCut performance reason cover page attention. Contain writer admit most box."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}

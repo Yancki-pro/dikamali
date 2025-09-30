@@ -1,0 +1,25 @@
+{
+    "name": "Doris Allen",
+    "age": 63,
+    "address": {
+        "street": "Sutton Stream",
+        "city": "West Megan",
+        "state": "New Mexico",
+        "zip": "64109"
+    },
+    "contact": {
+        "phone": "(649)340-9462",
+        "servicePhone": "800587423"
+    },
+    "birthday": "1962-05-03",
+    "ip": "106.73.99.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Become hear compare. Forget there red draw book state few. Woman husband left production.\nMeet by let eat. Protect serious lead listen less.",
+        "bio": "Never last usually at gun. Yeah discussion security off figure whatever remain contain. Finish air two he factor expert.\nLay maybe phone design enough pay. Outside health trip draw."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}

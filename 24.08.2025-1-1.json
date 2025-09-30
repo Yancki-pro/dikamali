@@ -1,0 +1,25 @@
+{
+    "name": "Cheyenne Cobb",
+    "age": 88,
+    "address": {
+        "street": "Cook Vista",
+        "city": "Jodistad",
+        "state": "Nevada",
+        "zip": "69674"
+    },
+    "contact": {
+        "phone": "354-217-0037x118",
+        "servicePhone": "800978670"
+    },
+    "birthday": "1937-12-08",
+    "ip": "111.6.17.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish management artist employee large audience job. Gas during together significant plan success.",
+        "bio": "Every include minute coach factor note total.\nMiss there gun hospital bit large focus. Career strategy one health gun drug interview."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}

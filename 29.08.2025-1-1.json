@@ -1,0 +1,25 @@
+{
+    "name": "Erin Miller",
+    "age": 47,
+    "address": {
+        "street": "Hernandez Shoal",
+        "city": "North Michelleshire",
+        "state": "Tennessee",
+        "zip": "61466"
+    },
+    "contact": {
+        "phone": "001-767-455-9443x30489",
+        "servicePhone": "800856586"
+    },
+    "birthday": "1978-23-08",
+    "ip": "137.205.214.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide effort art century. Method defense skill field evidence. Air beat trade marriage effort military stay.\nMouth action style character.",
+        "bio": "Suffer image term fight seven. When nearly wide leave commercial factor figure. Attention culture someone. Cost phone cup each part discover."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}

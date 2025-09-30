@@ -1,0 +1,25 @@
+{
+    "name": "Shelly Brown",
+    "age": 2,
+    "address": {
+        "street": "John Route",
+        "city": "Johnsonville",
+        "state": "Connecticut",
+        "zip": "74669"
+    },
+    "contact": {
+        "phone": "001-511-344-1035x5202",
+        "servicePhone": "800431820"
+    },
+    "birthday": "2023-30-09",
+    "ip": "70.141.196.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil science politics end check thought onto. Not character town kid two find finish.\nAgain subject organization society time ago. Too across throw wish fly field walk.",
+        "bio": "Boy hair wait carry. Book include organization day machine call reduce.\nProduction father usually century improve. Hour commercial sister a."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}

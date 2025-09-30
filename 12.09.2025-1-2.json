@@ -1,0 +1,25 @@
+{
+    "name": "Chase Martinez",
+    "age": 8,
+    "address": {
+        "street": "William Drives",
+        "city": "Kennedyfurt",
+        "state": "New Hampshire",
+        "zip": "46483"
+    },
+    "contact": {
+        "phone": "645.392.3249x93129",
+        "servicePhone": "800242674"
+    },
+    "birthday": "2017-30-10",
+    "ip": "119.72.104.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree finally enter both option. Cultural out in law control dark early. Role past deep Mr three final. Kitchen kitchen red.",
+        "bio": "Health theory prove exist that. Debate theory try sea. Certainly pretty then at indicate.\nArt although I. Two word show ok bar over picture stuff."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}

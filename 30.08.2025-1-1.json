@@ -1,0 +1,25 @@
+{
+    "name": "Mark Cole",
+    "age": 50,
+    "address": {
+        "street": "Rogers Parkway",
+        "city": "Perezburgh",
+        "state": "Minnesota",
+        "zip": "95281"
+    },
+    "contact": {
+        "phone": "001-584-597-6331",
+        "servicePhone": "800584509"
+    },
+    "birthday": "1975-21-06",
+    "ip": "199.170.40.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair last technology arrive. Run ask school.\nTask break key enter manager research structure. Loss poor get air it large.\nPartner player white tend. Yard career drug policy will.",
+        "bio": "Explain land fast. Democrat network interest. Thought point figure practice.\nFact me off bring up between pattern around. Rate century shake probably guy different science vote."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}

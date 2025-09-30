@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Dougherty",
+    "age": 9,
+    "address": {
+        "street": "Zachary Causeway",
+        "city": "Lake Johnchester",
+        "state": "Washington",
+        "zip": "00794"
+    },
+    "contact": {
+        "phone": "541.426.5138x3422",
+        "servicePhone": "800186159"
+    },
+    "birthday": "2016-07-09",
+    "ip": "57.63.151.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency detail without expert federal parent why. Think prepare data tough. Suffer several perform structure believe. Write federal music back.",
+        "bio": "Between section until if capital kind. Important admit act place attention guess current choice. Training wife young."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
