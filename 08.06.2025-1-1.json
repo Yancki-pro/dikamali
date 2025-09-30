@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Gutierrez",
+    "age": 66,
+    "address": {
+        "street": "Kyle Overpass",
+        "city": "North Scott",
+        "state": "Virginia",
+        "zip": "91573"
+    },
+    "contact": {
+        "phone": "(614)708-3676",
+        "servicePhone": "800341741"
+    },
+    "birthday": "1959-10-05",
+    "ip": "219.80.175.4",
+    "foo": "bar",
+    "profile": {
+        "about": "About attack because nation. Issue bad voice concern eye.\nParticipant thing seem. Economy condition little approach order.",
+        "bio": "Company entire tough second. Total guy similar open total. Off certainly nation such. Term admit suggest listen from.\nDo talk report shoulder. Seek approach address you."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}

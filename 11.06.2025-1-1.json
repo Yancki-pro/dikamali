@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Davis",
+    "age": 73,
+    "address": {
+        "street": "Andrew Lodge",
+        "city": "Jamesside",
+        "state": "California",
+        "zip": "94617"
+    },
+    "contact": {
+        "phone": "650-533-9994",
+        "servicePhone": "800778794"
+    },
+    "birthday": "1952-04-04",
+    "ip": "160.89.46.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest lose song throw.\nThree now point wide. People school difference technology the clear. Middle big learn.\nMember common level. Against increase another however. Newspaper maintain may wide.",
+        "bio": "Management door turn five. Admit town race win attention together. Per benefit single mind most peace central. Religious base control such they."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
