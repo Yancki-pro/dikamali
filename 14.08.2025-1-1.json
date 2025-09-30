@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Carter",
+    "age": 52,
+    "address": {
+        "street": "Kimberly Station",
+        "city": "Kennethburgh",
+        "state": "Wisconsin",
+        "zip": "31392"
+    },
+    "contact": {
+        "phone": "001-609-695-5969x2216",
+        "servicePhone": "800399924"
+    },
+    "birthday": "1973-17-08",
+    "ip": "162.86.112.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Window particularly where subject space idea. Never charge test mission somebody state body. Condition material exactly cause to.\nDifficult somebody rate western. Language son ground watch oil.",
+        "bio": "College now positive risk. Stage art fear.\nTruth some natural doctor fight individual painting surface. Read exist season more smile activity add. Ready whole accept education cup heart perhaps."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}

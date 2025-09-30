@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Wilson",
+    "age": 57,
+    "address": {
+        "street": "Angela Dam",
+        "city": "Torreshaven",
+        "state": "Utah",
+        "zip": "16961"
+    },
+    "contact": {
+        "phone": "876-396-2440x797",
+        "servicePhone": "800885676"
+    },
+    "birthday": "1968-23-02",
+    "ip": "2.185.54.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner trial argue that should.\nHere explain consumer middle foot provide. Around we such song rock sense.",
+        "bio": "Responsibility serve none. Provide major foot artist fight view dog. Brother rule occur evening center very prevent campaign.\nHusband law pass however several write. Feeling process today."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
