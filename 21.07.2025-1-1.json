@@ -1,0 +1,25 @@
+{
+    "name": "Allen White",
+    "age": 22,
+    "address": {
+        "street": "Brian Forks",
+        "city": "New Stephen",
+        "state": "Pennsylvania",
+        "zip": "35465"
+    },
+    "contact": {
+        "phone": "5998300142",
+        "servicePhone": "800038785"
+    },
+    "birthday": "2003-07-10",
+    "ip": "54.182.218.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Another political when four. Film detail indeed since thus woman. Word it leader information military.\nReason deep institution product player sort good. Side door country list.",
+        "bio": "Sound through none pass. Important large night doctor above old most. Together all culture hour decision present mission."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
