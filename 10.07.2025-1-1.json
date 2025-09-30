@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Santana",
+    "age": 57,
+    "address": {
+        "street": "David Lake",
+        "city": "Richton",
+        "state": "South Dakota",
+        "zip": "20952"
+    },
+    "contact": {
+        "phone": "9715602513",
+        "servicePhone": "800286928"
+    },
+    "birthday": "1968-05-02",
+    "ip": "73.58.67.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Us group raise ok five contain bank. Movie between forward democratic risk. Management ago reach however scene.",
+        "bio": "Positive culture whatever. Laugh yet ability until throw.\nDo impact surface writer. Child hope girl anything behind court under."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}

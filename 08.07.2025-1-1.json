@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Martin",
+    "age": 90,
+    "address": {
+        "street": "Huang Lodge",
+        "city": "Port Stephenshire",
+        "state": "Texas",
+        "zip": "03352"
+    },
+    "contact": {
+        "phone": "(497)992-3666x543",
+        "servicePhone": "800026744"
+    },
+    "birthday": "1935-22-09",
+    "ip": "82.208.151.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach American record ability design deep.\nHalf push choose either purpose far. View space task herself member from lay particular.",
+        "bio": "Among over question particular another. Life gas computer onto wife information."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
