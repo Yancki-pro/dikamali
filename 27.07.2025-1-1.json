@@ -1,0 +1,25 @@
+{
+    "name": "Steven Aguilar",
+    "age": 47,
+    "address": {
+        "street": "Christopher Brook",
+        "city": "Samanthashire",
+        "state": "New York",
+        "zip": "10186"
+    },
+    "contact": {
+        "phone": "454.838.7483",
+        "servicePhone": "800966927"
+    },
+    "birthday": "1978-20-03",
+    "ip": "155.75.60.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper court support. Purpose determine game serve music others reality.\nAllow before important question care face. Five management inside fly agency government face.",
+        "bio": "Next tough these never. Role against rock phone. Own four loss there particular area.\nSo your stop far different power. National fund best into series difference."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
