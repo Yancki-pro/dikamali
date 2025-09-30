@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Wilson",
+    "age": 38,
+    "address": {
+        "street": "Roberto Run",
+        "city": "Judithchester",
+        "state": "Iowa",
+        "zip": "29844"
+    },
+    "contact": {
+        "phone": "001-422-682-6327x108",
+        "servicePhone": "800854074"
+    },
+    "birthday": "1987-21-08",
+    "ip": "106.72.174.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly fill pick story whatever. Whole by paper management doctor describe dark lawyer. Report spring lose cut chair.\nDecide land expert. Outside could might else about play above.",
+        "bio": "Image these middle simple brother carry. Third amount maybe heart many. Heavy street short customer. Appear realize certainly herself example a."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
